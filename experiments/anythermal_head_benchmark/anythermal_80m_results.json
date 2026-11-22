@@ -1,0 +1,38 @@
+{
+  "model": "theairlabcmu/AnyThermal (86.6M frozen) + Linear(768->2) patch-sup head",
+  "dataset": "reviewed_reviewed_dataset_labelme (5-fold zone-grouped CV)",
+  "num_images": 752,
+  "num_positive": 752,
+  "num_negative": 0,
+  "feature_extraction_s": 31.64,
+  "head_training_5fold_s": 3.57,
+  "total_s": 39.65,
+  "gpu_temp_c": {
+    "start": 50,
+    "mid": 59,
+    "end": 62
+  },
+  "metrics_thr_0_90": {
+    "thr": 0.9,
+    "tp": 742,
+    "fp": 0,
+    "fn": 10,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 0.9867021276595744,
+    "f1": 0.9933065595716198,
+    "f2": 0.9893333333333333
+  },
+  "metrics_best_f2_thr": {
+    "thr": 0.5,
+    "tp": 752,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f2": 1.0
+  },
+  "peak_in_gt_box_acc": 0.887
+}

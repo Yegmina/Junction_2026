@@ -1,0 +1,15 @@
+{
+  "model": "Distilled ViT-S/14 (22.06M frozen) + Linear(384->2) patch-sup head",
+  "dataset": "reviewed_reviewed_dataset_labelme (5-fold zone-grouped CV)",
+  "num_images": 752,
+  "feature_extraction_s": 14.28,
+  "head_training_5fold_s": 2.58,
+  "total_s": 17.36,
+  "gpu_temp_c": {
+    "start": 53,
+    "end": 64
+  },
+  "recall_thr_0_90": 0.9761,
+  "tp_thr_0_90": 734,
+  "peak_in_gt_box_acc": 0.9069
+}
