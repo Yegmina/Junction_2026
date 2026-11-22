@@ -1,0 +1,15 @@
+{
+  "model": "Vanilla DINOv2 ViT-B/14 (86.6M frozen) + Linear(768->2) patch-sup head",
+  "dataset": "reviewed_reviewed_dataset_labelme (5-fold zone-grouped CV)",
+  "num_images": 752,
+  "feature_extraction_s": 29.4,
+  "head_training_5fold_s": 3.25,
+  "total_s": 65.08,
+  "gpu_temp_c": {
+    "start": 57,
+    "end": 62
+  },
+  "recall_thr_0_90": 0.9894,
+  "tp_thr_0_90": 744,
+  "peak_in_gt_box_acc": 0.9016
+}

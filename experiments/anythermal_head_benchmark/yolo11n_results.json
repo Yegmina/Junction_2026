@@ -1,0 +1,21 @@
+{
+  "model": "YOLO11n (2.6M)",
+  "train_images": 566,
+  "val_images": 186,
+  "epochs": 30,
+  "train_time_s": 79.07,
+  "gpu_temp_c": {
+    "start": 54,
+    "mid": 62,
+    "end": 65
+  },
+  "val_precision": 0.7747,
+  "val_recall": 0.7381,
+  "val_map50": 0.7565,
+  "val_map50_95": 0.3357,
+  "video_frames_1fps": 258,
+  "video_infer_s": 0.61,
+  "video_fps": 420.59,
+  "video_flagged_conf_0_25": 0,
+  "video_flagged_conf_0_50": 0
+}

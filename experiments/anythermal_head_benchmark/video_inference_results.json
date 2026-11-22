@@ -1,0 +1,12 @@
+{
+  "video_source": "/home/yehormsi/Videos/Jetson-crash-session-2026-11-04_162621",
+  "num_avi_segments": 5,
+  "num_frames_1fps": 258,
+  "inference_time_s": 10.56,
+  "fps_throughput": 24.42,
+  "flagged_thr_0_90": 258,
+  "flagged_thr_0_95": 258,
+  "flagged_thr_0_99": 258,
+  "mean_max_prob": 0.9998,
+  "median_max_prob": 0.9999
+}
